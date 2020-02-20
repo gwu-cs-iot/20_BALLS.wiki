@@ -5,7 +5,7 @@
 
 
 ### General Technical Approach
-* The project will have smart juggling balls with LEDs on them that change color based on commands that they are fed from a controller via a radio connection. They may also feature accelerators to give additional feedback.
+* The project will have smart juggling balls with LEDs on them that change color based on commands that they are fed from a controller via a radio connection. They may also feature accelerometors to give additional feedback.
 * The controller module will gain information about the juggling balls being thrown through the air via a camera feed using blob detection with OpenCV.
 * Based on the selected lighting pattern, that information will be used to send commands to the balls to change colors.
 #### Predicted technical challenges 
